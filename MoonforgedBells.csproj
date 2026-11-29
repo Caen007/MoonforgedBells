@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>10</LangVersion>
+    <AssemblyName>MoonforgedBells</AssemblyName>
+    <RootNamespace>Moonforged.Bells</RootNamespace>
+    <ValheimReferences Condition="'$(ValheimReferences)' == ''">$(MSBuildProjectDirectory)\Libs</ValheimReferences>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="bells" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="bells" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx;Jotunn;UnityEngine;UnityEngine.CoreModule;UnityEngine.AssetBundleModule;UnityEngine.AnimationModule;UnityEngine.AudioModule;UnityEngine.PhysicsModule;assembly_valheim">
+      <HintPath>$(ValheimReferences)\%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
+
+
+
