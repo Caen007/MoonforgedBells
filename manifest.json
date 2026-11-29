@@ -1,0 +1,16 @@
+{
+    "name": "MoonforgedBells",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/Caen007/MoonforgedBells",
+    "description": "Bring your settlements to life with five animated bells, unique sounds, automatic rope adjustment, proximity-triggered chimes and an interactive bell controller.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360",
+    "ValheimModding-Jotunn-2.30.3"
+  ],
+    "categories": [
+        "Building",
+        "Mods",
+        "Client-side",
+	"Misc"
+    ]
+}
